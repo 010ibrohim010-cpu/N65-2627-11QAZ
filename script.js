@@ -1480,7 +1480,7 @@ document.addEventListener("keydown", function (event) {
 
 const DOWNLOAD_CODE = "_min_010_";
 const DOWNLOAD_FILES = {
-    android: "https://github.com/010ibrohim010-cpu/N65-2627-11QAZ/releases/download/v1/android.apk",
+    android: "https://github.com/010ibrohim010-cpu/N65-2627-11QAZ/releases/download/untagged-3d0363be2fa2ec6e2e99/android.apk",
     ios: "ios.ipa"
 };
 
